@@ -59,5 +59,6 @@ Write-Host "✅ Signature CMS valide !" -ForegroundColor Green
 Write-Host "Cleanup."
 Remove-Item -Path $recipientKey -Force
 Remove-Item -Path $decryptedFilePath -Force
+Remove-Item -Path $tmp_pem_cert -Force
 
 Write-Host "✅ Fichier déchiffré et vérifié: $verifiedFilePath" -ForegroundColor Green
